@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://restorationindio.com/sitemap.xml
